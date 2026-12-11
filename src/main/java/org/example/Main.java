@@ -13,6 +13,5 @@ public class Main {
             // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
             IO.println("i = " + i);
         }
-        for(int i = 1; i <= 5; i++){IO.println("i = " + i);};
     }
 }
