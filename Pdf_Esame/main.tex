@@ -4,7 +4,7 @@
 % Packages
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[english]{babel}
+\usepackage[italian]{babel}
 \usepackage{graphicx}
 \usepackage{geometry}
 \usepackage{float}
@@ -21,7 +21,8 @@
 }
 
 \onehalfspacing
-
+\setlength{\parskip}{8pt}
+\setlength{\parindent}{0pt}
 \begin{document}
 
 % TITLE PAGE
@@ -54,6 +55,14 @@
 
 % CHAPTERS
 \chapter{Introduzione}
+
+FireWatch è il nome che ho deciso di dare al progetto da me realizzato, il cui obiettivo principale è quello di simulare un sistema di monitoraggio delle condizioni ambientali relative a un camino domestico.
+
+Il sistema è stato progettato per controllare quattro parametri differenti attraverso altrettanti sensori simulati: umidità ambientale, temperatura, concentrazione di monossido di carbonio e presenza di fumo.Il monitoraggio viene avviato su richiesta dell'utente. Una volta attivato, il sistema provvede automaticamente a generare le misurazioni dei quattro sensori a intervalli regolari, analizzando i valori ottenuti per verificare il rispetto delle soglie configurate.
+
+Nel caso in cui venga rilevato un valore anomalo, il sistema provvede a generare una notifica per informare l'utente della situazione. È inoltre possibile consultare lo storico delle misurazioni, visualizzare lo stato dei sensori e modificare le soglie di riferimento.
+
+Il progetto è stato sviluppato utilizzando il linguaggio Java e applicando alcuni Design Pattern, con l'obiettivo di ottenere una struttura software modulare, organizzata e facilmente estendibile.
 
 \chapter{Analisi}
 
