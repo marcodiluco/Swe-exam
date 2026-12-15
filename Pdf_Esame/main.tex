@@ -66,6 +66,21 @@ Il progetto è stato sviluppato utilizzando il linguaggio Java e applicando alcu
 
 \chapter{Analisi}
 
+\section{Casi d'uso}
+
+Analizzando le funzionalità e gli obiettivi di FireWatch, ho individuato i casi d'uso riportati nel diagramma seguente. Essi rappresentano le principali operazioni che l'utente può effettuare attraverso il sistema e i processi automatici che vengono attivati durante il monitoraggio.
+
+Tra tutti i casi d'uso individuati, ho deciso di concentrarmi in particolare su tre, che ritengo essere i più significativi per il funzionamento del sistema: Avviare monitoraggio, Generare notifica e Configurare soglie. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{immagini/UseCaseDiagram1.png}
+    \caption{Diagramma dei casi d'uso di FireWatch}
+    \label{fig:use-case}
+\end{figure}
+
+Nel diagramma è presente una relazione di tipo 'include' tra il caso d'uso Avviare monitoraggio e Generare e analizzare misurazioni, poiché l'avvio del monitoraggio comporta necessariamente l'esecuzione di queste operazioni. È inoltre presente una relazione di tipo 'extend' tra Generare notifica e Generare e analizzare misurazioni, in quanto la generazione di una notifica avviene soltanto quando, durante l'analisi, viene rilevata una condizione anomala.
+
 \chapter{Implementazione Delle Classi}
 
 \chapter{Test}
