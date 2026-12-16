@@ -5172,7 +5172,7 @@
 											"top": 147,
 											"width": 176.9697265625,
 											"height": 13,
-											"text": "+getSensor()",
+											"text": "+getSensor(): String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -5190,7 +5190,7 @@
 											"top": 162,
 											"width": 176.9697265625,
 											"height": 13,
-											"text": "+getMax()",
+											"text": "+getMax(): double",
 											"horizontalAlignment": 0
 										},
 										{
@@ -5208,7 +5208,7 @@
 											"top": 177,
 											"width": 176.9697265625,
 											"height": 13,
-											"text": "+getMin()",
+											"text": "+getMin(): double",
 											"horizontalAlignment": 0
 										},
 										{
@@ -5226,7 +5226,7 @@
 											"top": 192,
 											"width": 176.9697265625,
 											"height": 13,
-											"text": "+setMax(value: double)",
+											"text": "+setMax(value: double): void",
 											"horizontalAlignment": 0
 										},
 										{
@@ -5244,7 +5244,7 @@
 											"top": 207,
 											"width": 176.9697265625,
 											"height": 13,
-											"text": "+setMin(value: double)",
+											"text": "+setMin(value: double): void",
 											"horizontalAlignment": 0
 										}
 									],
@@ -5359,7 +5359,7 @@
 											"parentStyle": true,
 											"left": 405,
 											"top": 87,
-											"width": 131.1650390625,
+											"width": 157.89501953125,
 											"height": 13,
 											"text": "Measurement"
 										},
@@ -5397,7 +5397,7 @@
 									"parentStyle": true,
 									"left": 400,
 									"top": 80,
-									"width": 141.1650390625,
+									"width": 167.89501953125,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGifxffXKQyYe4="
@@ -5435,7 +5435,7 @@
 											"parentStyle": true,
 											"left": 405,
 											"top": 110,
-											"width": 131.1650390625,
+											"width": 157.89501953125,
 											"height": 13,
 											"text": "+Value: double",
 											"horizontalAlignment": 0
@@ -5453,7 +5453,7 @@
 											"parentStyle": true,
 											"left": 405,
 											"top": 125,
-											"width": 131.1650390625,
+											"width": 157.89501953125,
 											"height": 13,
 											"text": "+Time: LocalDateTime",
 											"horizontalAlignment": 0
@@ -5471,7 +5471,7 @@
 											"parentStyle": true,
 											"left": 405,
 											"top": 140,
-											"width": 131.1650390625,
+											"width": 157.89501953125,
 											"height": 13,
 											"text": "+SensorType: String",
 											"horizontalAlignment": 0
@@ -5481,7 +5481,7 @@
 									"parentStyle": true,
 									"left": 400,
 									"top": 105,
-									"width": 141.1650390625,
+									"width": 167.89501953125,
 									"height": 53
 								},
 								{
@@ -5507,7 +5507,7 @@
 											"parentStyle": true,
 											"left": 405,
 											"top": 163,
-											"width": 131.1650390625,
+											"width": 157.89501953125,
 											"height": 13,
 											"text": "+getValue(): double",
 											"horizontalAlignment": 0
@@ -5525,9 +5525,9 @@
 											"parentStyle": true,
 											"left": 405,
 											"top": 178,
-											"width": 131.1650390625,
+											"width": 157.89501953125,
 											"height": 13,
-											"text": "+getTime()",
+											"text": "+getTime(): LocalDateTime",
 											"horizontalAlignment": 0
 										},
 										{
@@ -5543,9 +5543,9 @@
 											"parentStyle": true,
 											"left": 405,
 											"top": 193,
-											"width": 131.1650390625,
+											"width": 157.89501953125,
 											"height": 13,
-											"text": "+getSensor()",
+											"text": "+getSensor(): String",
 											"horizontalAlignment": 0
 										}
 									],
@@ -5553,7 +5553,7 @@
 									"parentStyle": true,
 									"left": 400,
 									"top": 158,
-									"width": 141.1650390625,
+									"width": 167.89501953125,
 									"height": 53
 								},
 								{
@@ -5599,7 +5599,7 @@
 							"containerChangeable": true,
 							"left": 400,
 							"top": 80,
-							"width": 140.1650390625,
+							"width": 166.89501953125,
 							"height": 131,
 							"nameCompartment": {
 								"$ref": "AAAAAAGifxffXKQxqMY="
@@ -5828,7 +5828,7 @@
 											"top": 162,
 											"width": 166.61669921875,
 											"height": 13,
-											"text": "+getSensor()",
+											"text": "+getSensor(): string",
 											"horizontalAlignment": 0
 										},
 										{
@@ -5846,7 +5846,7 @@
 											"top": 177,
 											"width": 166.61669921875,
 											"height": 13,
-											"text": "+getMeasurement()",
+											"text": "+getMeasurement(): double",
 											"horizontalAlignment": 0
 										},
 										{
@@ -5864,7 +5864,7 @@
 											"top": 192,
 											"width": 166.61669921875,
 											"height": 13,
-											"text": "+getMessage()",
+											"text": "+getMessage(): string",
 											"horizontalAlignment": 0
 										},
 										{
@@ -5882,7 +5882,7 @@
 											"top": 207,
 											"width": 166.61669921875,
 											"height": 13,
-											"text": "+getTime()",
+											"text": "+getTime(): LocalDateTime",
 											"horizontalAlignment": 0
 										}
 									],
@@ -9201,7 +9201,18 @@
 									"_parent": {
 										"$ref": "AAAAAAGifxfkLaRSxEY="
 									},
-									"name": "getSensor"
+									"name": "getSensor",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6SXEqoqGmo=",
+											"_parent": {
+												"$ref": "AAAAAAGif4XqGakI/TE="
+											},
+											"type": "String",
+											"direction": "return"
+										}
+									]
 								},
 								{
 									"_type": "UMLOperation",
@@ -9209,7 +9220,18 @@
 									"_parent": {
 										"$ref": "AAAAAAGifxfkLaRSxEY="
 									},
-									"name": "getMax"
+									"name": "getMax",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6S6LaotH+0=",
+											"_parent": {
+												"$ref": "AAAAAAGif4YRlKkQTdw="
+											},
+											"type": "double",
+											"direction": "return"
+										}
+									]
 								},
 								{
 									"_type": "UMLOperation",
@@ -9217,7 +9239,18 @@
 									"_parent": {
 										"$ref": "AAAAAAGifxfkLaRSxEY="
 									},
-									"name": "getMin"
+									"name": "getMin",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6TT56owPD0=",
+											"_parent": {
+												"$ref": "AAAAAAGif4YzIKkYKuk="
+											},
+											"type": "double",
+											"direction": "return"
+										}
+									]
 								},
 								{
 									"_type": "UMLOperation",
@@ -9235,6 +9268,15 @@
 											},
 											"name": "value",
 											"type": "double"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6TokqoztgE=",
+											"_parent": {
+												"$ref": "AAAAAAGif4ZdZakgygE="
+											},
+											"type": "void",
+											"direction": "return"
 										}
 									]
 								},
@@ -9254,6 +9296,15 @@
 											},
 											"name": "value",
 											"type": "double"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6UGbKo2jm0=",
+											"_parent": {
+												"$ref": "AAAAAAGif4dVJqkpnSM="
+											},
+											"type": "void",
+											"direction": "return"
 										}
 									]
 								}
@@ -9321,7 +9372,18 @@
 									"_parent": {
 										"$ref": "AAAAAAGifxffXKQuerk="
 									},
-									"name": "getTime"
+									"name": "getTime",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6QinKoklOA=",
+											"_parent": {
+												"$ref": "AAAAAAGif4KEXKjumMs="
+											},
+											"type": "LocalDateTime",
+											"direction": "return"
+										}
+									]
 								},
 								{
 									"_type": "UMLOperation",
@@ -9329,7 +9391,18 @@
 									"_parent": {
 										"$ref": "AAAAAAGifxffXKQuerk="
 									},
-									"name": "getSensor"
+									"name": "getSensor",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6RKuKon72c=",
+											"_parent": {
+												"$ref": "AAAAAAGif4LO3Kj2pB0="
+											},
+											"type": "String",
+											"direction": "return"
+										}
+									]
 								}
 							]
 						},
@@ -9385,7 +9458,18 @@
 									"_parent": {
 										"$ref": "AAAAAAGifxfnyaR2t4k="
 									},
-									"name": "getSensor"
+									"name": "getSensor",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6VyHao53uM=",
+											"_parent": {
+												"$ref": "AAAAAAGif4pplalO7Qo="
+											},
+											"type": "string",
+											"direction": "return"
+										}
+									]
 								},
 								{
 									"_type": "UMLOperation",
@@ -9393,7 +9477,18 @@
 									"_parent": {
 										"$ref": "AAAAAAGifxfnyaR2t4k="
 									},
-									"name": "getMeasurement"
+									"name": "getMeasurement",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6Wyh6o/5c8=",
+											"_parent": {
+												"$ref": "AAAAAAGif4qGxalWtfs="
+											},
+											"type": "double",
+											"direction": "return"
+										}
+									]
 								},
 								{
 									"_type": "UMLOperation",
@@ -9401,7 +9496,18 @@
 									"_parent": {
 										"$ref": "AAAAAAGifxfnyaR2t4k="
 									},
-									"name": "getMessage"
+									"name": "getMessage",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6WEe6o8DuQ=",
+											"_parent": {
+												"$ref": "AAAAAAGif4rF4qleEBY="
+											},
+											"type": "string",
+											"direction": "return"
+										}
+									]
 								},
 								{
 									"_type": "UMLOperation",
@@ -9409,7 +9515,18 @@
 									"_parent": {
 										"$ref": "AAAAAAGifxfnyaR2t4k="
 									},
-									"name": "getTime"
+									"name": "getTime",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGif6XdwKpCwxU=",
+											"_parent": {
+												"$ref": "AAAAAAGif4rlhqlmmQ8="
+											},
+											"type": "LocalDateTime",
+											"direction": "return"
+										}
+									]
 								}
 							]
 						}
