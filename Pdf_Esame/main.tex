@@ -11,6 +11,8 @@
 \usepackage{booktabs}
 \usepackage{hyperref}
 \usepackage{setspace}
+\usepackage{tabularx}
+\usepackage{array}
 
 % Page layout
 \geometry{
@@ -80,6 +82,116 @@ Tra tutti i casi d'uso individuati, ho deciso di concentrarmi in particolare su 
 \end{figure}
 
 Nel diagramma è presente una relazione di tipo 'include' tra il caso d'uso Avviare monitoraggio e Generare e analizzare misurazioni, poiché l'avvio del monitoraggio comporta necessariamente l'esecuzione di queste operazioni. È inoltre presente una relazione di tipo 'extend' tra Generare notifica e Generare e analizzare misurazioni, in quanto la generazione di una notifica avviene soltanto quando, durante l'analisi, viene rilevata una condizione anomala.
+
+\subsection{Avviare monitoraggio}
+
+Questo è senz'altro uno dei casi d'uso più rilevanti, descrive la procedura attraverso cui l'utente avvia il monitoraggio di FireWatch. Una volta avviato, il sistema attiva i quattro sensori simulati e comincia a generare automaticamente le misurazioni a intervalli regolari, analizzando i valori rilevati per individuare eventuali anomaliei: una descrizione più dettagliata
+si trova in Tabella 2.1.
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{0.9\textwidth}{|p{3.5cm}|X|}
+\hline
+\textbf{Use case field} & \textbf{Description} \\
+\hline
+Use case name & Avviare monitoraggio \\
+\hline
+Actors & User \\
+\hline
+Precondition & Il sistema è stato avviato e il monitoraggio non è ancora attivo. \\
+\hline
+Postcondition & Il monitoraggio risulta attivo e il sistema genera periodicamente nuove misurazioni. \\
+\hline
+main success scenario &
+\begin{minipage}[t]{\linewidth}
+\begin{enumerate}
+    \item L'utente richiede l'avvio del monitoraggio.
+    \item Il sistema attiva il monitoraggio.
+    \item Il sistema avvia la generazione e l'analisi periodica delle misurazioni.
+\end{enumerate}
+\end{minipage} \\
+\hline
+Alternative scenario & Se il monitoraggio è già attivo, il sistema comunica all'utente che non è possibile avviarlo nuovamente. \\
+\hline
+\end{tabularx}
+\caption{Descrizione del caso d'uso Avviare monitoraggio}
+\label{tab:avviare-monitoraggio}
+\end{table}
+
+\subsection{Generare notifica}
+
+Questo caso d’uso descrive il processo attraverso cui FireWatch genera una notifica quando viene rilevata una condizione anomala durante il monitoraggio. Quando una misurazione supera la soglia configurata, il sistema individua l’anomalia e genera una notifica di errore relative al problema rilevato che l'utente in un secondo momento può visualizzare: una descrizione più dettagliata
+si trova in Tabella 2.2.
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{0.9\textwidth}{|p{3.5cm}|X|}
+\hline
+\textbf{Use case field} & \textbf{Description} \\
+\hline
+Use case name & Generare notifica \\
+\hline
+Actors & Sistema (FireWatch) \\
+\hline
+Precondizioni & Il monitoraggio è attivo ed è stata rilevata una misurazione anomala. \\
+\hline
+Postcondizioni & Una notifica viene generata. \\
+\hline
+Scenario principale &
+\begin{minipage}[t]{\linewidth}
+\begin{enumerate}
+    \item Il sistema rileva una misurazione che supera la soglia configurata.
+    \item Il sistema identifica il tipo di anomalia.
+    \item Il sistema genera una notifica contenente le informazioni relative all'anomalia rilevata.
+    \item Il sistema salva la notifica, rendendola disponibile per una successiva consultazione da parte dell'utente.
+\end{enumerate}
+\end{minipage} \\
+\hline
+Scenario alternativo & Se nessuna anomalia viene rilevata, il sistema non genera alcuna notifica. \\
+\hline
+\end{tabularx}
+\caption{Descrizione del caso d'uso Generare notifica}
+\label{tab:generare-notifica}
+\end{table}
+
+\subsection{Modificare limiti}
+
+Questo caso d’uso descrive la funzionalità attraverso cui l'utente può modificare le soglie di riferimento dei quattro parametri monitorati da FireWatch. In questo modo è possibile personalizzare i valori limite utilizzati dal sistema per individuare eventuali condizioni anomale durante il monitoraggio: una descrizione più dettagliata si trova in Tabella 2.3.
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{0.9\textwidth}{|p{3.5cm}|X|}
+\hline
+\textbf{Use case field} & \textbf{Description} \\
+\hline
+Use case name & Modificare limiti \\
+\hline
+Actors & User \\
+\hline
+Precondizioni & Il sistema è stato avviato. \\
+\hline
+Postcondizioni & Le nuove soglie vengono salvate e utilizzate dal sistema durante il monitoraggio. \\
+\hline
+Scenario principale &
+\begin{minipage}[t]{\linewidth}
+\begin{enumerate}
+    \item L'utente richiede la configurazione delle soglie.
+    \item Il sistema mostra le soglie attualmente impostate per i quattro parametri monitorati.
+    \item L'utente modifica uno o più valori limite.
+    \item Il sistema verifica la validità dei valori inseriti.
+    \item Il sistema salva le nuove soglie configurate.
+\end{enumerate}
+\end{minipage} \\
+\hline
+Scenario alternativo & Se uno o più valori inseriti non sono validi, il sistema comunica l'errore all'utente e richiede di correggere i valori. \\
+\hline
+\end{tabularx}
+\caption{Descrizione del caso d'uso Configurare soglie}
+\label{tab:configurare-soglie}
+\end{table}
 
 \chapter{Implementazione Delle Classi}
 
