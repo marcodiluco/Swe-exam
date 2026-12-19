@@ -4786,7 +4786,7 @@
 											"top": 54,
 											"width": 575,
 											"height": 13,
-											"text": "Domain"
+											"text": "domain"
 										},
 										{
 											"_type": "LabelView",
@@ -4905,7 +4905,7 @@
 											"top": 278,
 											"width": 703,
 											"height": 13,
-											"text": "Sensor"
+											"text": "sensor"
 										},
 										{
 											"_type": "LabelView",
@@ -5045,7 +5045,7 @@
 											"top": -240,
 											"width": 83.0654296875,
 											"height": 13,
-											"text": "(from Domain)"
+											"text": "(from domain)"
 										},
 										{
 											"_type": "LabelView",
@@ -5382,7 +5382,7 @@
 											"top": -248,
 											"width": 83.0654296875,
 											"height": 13,
-											"text": "(from Domain)"
+											"text": "(from domain)"
 										},
 										{
 											"_type": "LabelView",
@@ -5683,7 +5683,7 @@
 											"top": -248,
 											"width": 83.0654296875,
 											"height": 13,
-											"text": "(from Domain)"
+											"text": "(from domain)"
 										},
 										{
 											"_type": "LabelView",
@@ -6020,7 +6020,7 @@
 											"top": 152,
 											"width": 79.4599609375,
 											"height": 13,
-											"text": "(from Sensor)"
+											"text": "(from sensor)"
 										},
 										{
 											"_type": "LabelView",
@@ -6249,7 +6249,7 @@
 											"top": -56,
 											"width": 79.4599609375,
 											"height": 13,
-											"text": "(from Sensor)"
+											"text": "(from sensor)"
 										},
 										{
 											"_type": "LabelView",
@@ -6478,7 +6478,7 @@
 											"top": 40,
 											"width": 79.4599609375,
 											"height": 13,
-											"text": "(from Sensor)"
+											"text": "(from sensor)"
 										},
 										{
 											"_type": "LabelView",
@@ -6692,7 +6692,7 @@
 											"top": 614,
 											"width": 679,
 											"height": 13,
-											"text": "Monitoring"
+											"text": "monitoring"
 										},
 										{
 											"_type": "LabelView",
@@ -6835,7 +6835,7 @@
 											"top": 208,
 											"width": 98.96630859375,
 											"height": 13,
-											"text": "(from Monitoring)"
+											"text": "(from monitoring)"
 										},
 										{
 											"_type": "LabelView",
@@ -7244,7 +7244,7 @@
 											"top": 560,
 											"width": 98.96630859375,
 											"height": 13,
-											"text": "(from Monitoring)"
+											"text": "(from monitoring)"
 										},
 										{
 											"_type": "LabelView",
@@ -7473,7 +7473,7 @@
 											"top": 296,
 											"width": 98.96630859375,
 											"height": 13,
-											"text": "(from Monitoring)"
+											"text": "(from monitoring)"
 										},
 										{
 											"_type": "LabelView",
@@ -7687,7 +7687,7 @@
 											"top": 1014,
 											"width": 599,
 											"height": 13,
-											"text": "Observer"
+											"text": "observer"
 										},
 										{
 											"_type": "LabelView",
@@ -7787,12 +7787,13 @@
 											"_parent": {
 												"$ref": "AAAAAAGif3J6iahHu64="
 											},
-											"visible": false,
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": -208,
-											"top": 424,
-											"height": 13
+											"left": 173,
+											"top": 1053,
+											"width": 221.76513671875,
+											"height": 13,
+											"text": "«interface»"
 										},
 										{
 											"_type": "LabelView",
@@ -7803,7 +7804,7 @@
 											"font": "Arial;13;1",
 											"parentStyle": true,
 											"left": 173,
-											"top": 1055,
+											"top": 1068,
 											"width": 221.76513671875,
 											"height": 13,
 											"text": "Observer"
@@ -7821,7 +7822,7 @@
 											"top": 424,
 											"width": 91.72998046875,
 											"height": 13,
-											"text": "(from Observer)"
+											"text": "(from observer)"
 										},
 										{
 											"_type": "LabelView",
@@ -7843,7 +7844,7 @@
 									"left": 168,
 									"top": 1048,
 									"width": 231.76513671875,
-									"height": 25,
+									"height": 38,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGif3J6iahI/yo="
 									},
@@ -7869,7 +7870,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 168,
-									"top": 1073,
+									"top": 1086,
 									"width": 231.76513671875,
 									"height": 10
 								},
@@ -7895,7 +7896,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 173,
-											"top": 1088,
+											"top": 1101,
 											"width": 221.76513671875,
 											"height": 13,
 											"text": "+update(notification: Notification): void",
@@ -7905,7 +7906,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 168,
-									"top": 1083,
+									"top": 1096,
 									"width": 231.76513671875,
 									"height": 23
 								},
@@ -7953,7 +7954,7 @@
 							"left": 168,
 							"top": 1048,
 							"width": 230.76513671875,
-							"height": 58,
+							"height": 71,
 							"nameCompartment": {
 								"$ref": "AAAAAAGif3J6iahHu64="
 							},
@@ -8030,7 +8031,7 @@
 											"top": 472,
 											"width": 91.72998046875,
 											"height": 13,
-											"text": "(from Observer)"
+											"text": "(from observer)"
 										},
 										{
 											"_type": "LabelView",
@@ -8238,7 +8239,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGif2SYcKbJJAU="
 											},
-											"font": "Arial;13;1",
+											"font": "Arial;13;3",
 											"parentStyle": true,
 											"left": 101,
 											"top": 887,
@@ -8259,7 +8260,7 @@
 											"top": 672,
 											"width": 98.96630859375,
 											"height": 13,
-											"text": "(from Monitoring)"
+											"text": "(from monitoring)"
 										},
 										{
 											"_type": "LabelView",
@@ -8488,7 +8489,7 @@
 											"top": 200,
 											"width": 79.4599609375,
 											"height": 13,
-											"text": "(from Sensor)"
+											"text": "(from sensor)"
 										},
 										{
 											"_type": "LabelView",
@@ -8789,7 +8790,7 @@
 											"top": 16,
 											"width": 79.4599609375,
 											"height": 13,
-											"text": "(from Sensor)"
+											"text": "(from sensor)"
 										},
 										{
 											"_type": "LabelView",
@@ -8982,12 +8983,13 @@
 											"_parent": {
 												"$ref": "AAAAAAGif3K7uahxpqE="
 											},
-											"visible": false,
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": -416,
-											"top": 480,
-											"height": 13
+											"left": 189,
+											"top": 1149,
+											"width": 273.03515625,
+											"height": 13,
+											"text": "«interface»"
 										},
 										{
 											"_type": "LabelView",
@@ -8997,8 +8999,8 @@
 											},
 											"font": "Arial;13;1",
 											"parentStyle": true,
-											"left": 197,
-											"top": 1175,
+											"left": 189,
+											"top": 1164,
 											"width": 273.03515625,
 											"height": 13,
 											"text": "Subject"
@@ -9012,11 +9014,11 @@
 											"visible": false,
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": -416,
-											"top": 480,
+											"left": -432,
+											"top": 432,
 											"width": 91.72998046875,
 											"height": 13,
-											"text": "(from Observer)"
+											"text": "(from observer)"
 										},
 										{
 											"_type": "LabelView",
@@ -9027,18 +9029,18 @@
 											"visible": false,
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": -416,
-											"top": 480,
+											"left": -432,
+											"top": 432,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
 									],
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 192,
-									"top": 1168,
+									"left": 184,
+									"top": 1144,
 									"width": 283.03515625,
-									"height": 25,
+									"height": 38,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGif3K7uahybX8="
 									},
@@ -9063,8 +9065,8 @@
 									},
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 192,
-									"top": 1193,
+									"left": 184,
+									"top": 1182,
 									"width": 283.03515625,
 									"height": 10
 								},
@@ -9089,8 +9091,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 197,
-											"top": 1208,
+											"left": 189,
+											"top": 1197,
 											"width": 273.03515625,
 											"height": 13,
 											"text": "+attach(observer: Observer): void",
@@ -9107,8 +9109,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 197,
-											"top": 1223,
+											"left": 189,
+											"top": 1212,
 											"width": 273.03515625,
 											"height": 13,
 											"text": "+detach(observer: Observer): void",
@@ -9125,8 +9127,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 197,
-											"top": 1238,
+											"left": 189,
+											"top": 1227,
 											"width": 273.03515625,
 											"height": 13,
 											"text": "+notifyObservers(notification: Notification): void",
@@ -9135,8 +9137,8 @@
 									],
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 192,
-									"top": 1203,
+									"left": 184,
+									"top": 1192,
 									"width": 283.03515625,
 									"height": 53
 								},
@@ -9152,8 +9154,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": -256,
-									"top": 328,
+									"left": -264,
+									"top": 304,
 									"width": 10,
 									"height": 10
 								},
@@ -9169,8 +9171,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": -256,
-									"top": 328,
+									"left": -264,
+									"top": 304,
 									"width": 10,
 									"height": 10
 								}
@@ -9181,10 +9183,10 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"containerChangeable": true,
-							"left": 192,
-							"top": 1168,
+							"left": 184,
+							"top": 1144,
 							"width": 282.03515625,
-							"height": 88,
+							"height": 101,
 							"nameCompartment": {
 								"$ref": "AAAAAAGif3K7uahxpqE="
 							},
@@ -9261,7 +9263,7 @@
 											"top": 24,
 											"width": 98.96630859375,
 											"height": 13,
-											"text": "(from Monitoring)"
+											"text": "(from monitoring)"
 										},
 										{
 											"_type": "LabelView",
@@ -9490,7 +9492,7 @@
 											"top": 288,
 											"width": 98.96630859375,
 											"height": 13,
-											"text": "(from Monitoring)"
+											"text": "(from monitoring)"
 										},
 										{
 											"_type": "LabelView",
@@ -9667,7 +9669,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Domain",
+					"name": "domain",
 					"ownedElements": [
 						{
 							"_type": "UMLClass",
@@ -10049,7 +10051,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Sensor",
+					"name": "sensor",
 					"ownedElements": [
 						{
 							"_type": "UMLClass",
@@ -10352,7 +10354,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Monitoring",
+					"name": "monitoring",
 					"ownedElements": [
 						{
 							"_type": "UMLClass",
@@ -10690,7 +10692,8 @@
 										}
 									]
 								}
-							]
+							],
+							"isAbstract": true
 						},
 						{
 							"_type": "UMLClass",
@@ -10814,7 +10817,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Observer",
+					"name": "observer",
 					"ownedElements": [
 						{
 							"_type": "UMLClass",
@@ -10823,6 +10826,7 @@
 								"$ref": "AAAAAAGif3Her6gmBOo="
 							},
 							"name": "Observer",
+							"stereotype": "interface",
 							"operations": [
 								{
 									"_type": "UMLOperation",
@@ -10914,6 +10918,7 @@
 								"$ref": "AAAAAAGif3Her6gmBOo="
 							},
 							"name": "Subject",
+							"stereotype": "interface",
 							"operations": [
 								{
 									"_type": "UMLOperation",
